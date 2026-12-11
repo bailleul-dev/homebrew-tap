@@ -14,6 +14,7 @@ brew reinstall bailleul-dev/tap/protokol-cli
 ## Robine (Mac app)
 
 ```bash
+brew trust --cask bailleul-dev/tap/robine
 brew install --cask bailleul-dev/tap/robine
 ```
 
