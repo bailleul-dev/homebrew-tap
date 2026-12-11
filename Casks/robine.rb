@@ -7,6 +7,7 @@ cask "robine" do
   desc "Personal assistant"
   homepage "https://github.com/bailleul-dev/homebrew-tap"
 
+  auto_updates true
   depends_on arch: :arm64
   depends_on macos: :tahoe
 
